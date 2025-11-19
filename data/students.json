@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "id_delima": "DELIMA001",
+    "name": "Ahmad Bin Ali",
+    "kp": "900101015432",
+    "class": "5 Bestari",
+    "active": true
+  },
+  {
+    "id": "2",
+    "id_delima": "DELIMA002",
+    "name": "Siti Binti Abu",
+    "kp": "910202015432",
+    "class": "6 Cemerlang",
+    "active": true
+  },
+  {
+    "id": "1763530314431-1",
+    "id_delima": "DELIMA003",
+    "name": "Ali Bin Abu",
+    "kp": "990101015432",
+    "class": "2A",
+    "active": true
+  },
+  {
+    "id": "1763530314431-2",
+    "id_delima": "DELIMA004",
+    "name": "Aminah Binti Talib",
+    "kp": "980202015432",
+    "class": "3B",
+    "active": true
+  }
+]
